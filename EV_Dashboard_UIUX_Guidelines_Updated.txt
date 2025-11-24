@@ -1,0 +1,69 @@
+
+UI/UX Guidelines for EV Car Dashboard (QML)
+Introduction
+This document outlines UI/UX guidelines for designing an Electric Vehicle (EV) dashboard using QML, adhering to current automotive and industrial standards. The goal is to ensure consistency, usability, and performance across all screens.
+Design Principles
+• Consistency: Maintain uniform design across all screens.
+• Clarity: Prioritize readability and clear visual hierarchy.
+• Responsiveness: Adapt to various resolutions and orientations.
+• Minimalism: Avoid clutter, focus on essential information.
+• Safety: Ensure compliance with automotive UI safety standards.
+Layout & Navigation
+• Use a sidebar for primary navigation with intuitive icons.
+• Group related features logically (Energy, Battery, Performance, Health, Charging, Climate, Trips).
+• Maintain consistent spacing and alignment across cards and charts.
+• Ensure quick access to critical actions (Lock, Climate, Charge).
+Color & Typography
+• Dark theme with high-contrast accent colors for KPIs.
+• Use color coding for status indicators (Green: Healthy, Red: Alert).
+• Typography: Sans-serif font, minimum size 14px for readability.
+• Avoid excessive color saturation to reduce driver distraction.
+Component Guidelines
+Cards:
+• Rounded corners, subtle shadows for depth.
+• Display KPIs prominently with icons.
+Charts:
+• Use smooth animations for transitions.
+• Ensure legends and axis labels are clear.
+Buttons:
+• Minimum size 48px for touch targets.
+• Use clear labels and icons.
+Sliders & Toggles:
+• Provide visual feedback on interaction.
+• Ensure accessibility for color-blind users.
+Interaction Patterns
+• Support touch gestures (swipe, tap) for navigation.
+• Provide haptic or visual feedback for critical actions.
+• Avoid multi-step interactions for essential controls.
+Accessibility
+• High-contrast mode for low-vision users.
+• Screen reader support using accessible QML properties.
+• Avoid reliance on color alone for status indicators.
+Performance Optimization
+• Use GPU-accelerated rendering for charts and animations.
+• Implement lazy loading for heavy components like maps.
+• Optimize memory usage for embedded hardware (<150MB).
+Internationalization
+• Wrap all text in qsTr() for translation.
+• Support locale-specific date, time, and numeric formats.
+Testing & Validation
+• Conduct usability testing for touch interactions.
+• Validate color contrast ratios for accessibility compliance.
+• Perform automated UI tests using Squish or Qt Test.
+Coding Standards & Safety
+• Follow Qt and QML coding conventions for naming and structure.
+• Use consistent indentation and property ordering in QML files.
+• Implement input validation for all user interactions.
+• Ensure compliance with ISO 26262 for automotive functional safety.
+• Avoid blocking UI threads; use asynchronous calls for heavy operations.
+Architecture & Design Patterns
+• Adopt MVVM (Model-View-ViewModel) pattern for separation of concerns.
+• Use QML for UI layer and C++ for business logic and hardware integration.
+• Implement reusable QML components for common UI elements (buttons, cards, charts).
+• Maintain modular architecture for scalability and maintainability.
+Tooling & Workflow
+• Use Qt Creator or Visual Studio with Qt plugin for development.
+• Version control with Git; follow GitFlow branching strategy.
+• Continuous Integration (CI) with automated builds and UI tests using Squish or Qt Test.
+• Code review process for all commits to ensure quality and compliance.
+• Maintain design assets in Figma or Adobe XD for UI prototyping.

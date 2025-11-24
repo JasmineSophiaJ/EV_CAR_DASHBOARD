@@ -1,0 +1,98 @@
+
+High-Level Requirements for QML-Based Automotive Dashboard UI
+Application Overview
+The application is an Automotive Energy & Performance Dashboard built using Qt/QML for embedded systems. It provides real-time monitoring, analytics, and control features for electric vehicles (EVs). The UI must be responsive, modular, and optimized for touch and embedded hardware.
+Architecture
+• Framework: Qt 6.x with QML for UI and C++ backend
+• Design Pattern: MVVM (Model-View-ViewModel) for clean separation of UI and logic
+• Data Binding: Use Property, Signal, and Slot for real-time updates
+• Componentization: Each screen implemented as a separate QML component with reusable widgets
+UI/UX Requirements
+• Resolution: 1280x720 minimum, scalable for higher resolutions
+• Color Scheme: Dark theme with high-contrast accent colors
+• Typography: Sans-serif font, minimum size 14px for readability
+• Touch Optimization: Minimum 48px touch targets
+• Accessibility: Support for screen readers and high-contrast mode
+Theme Tokens & Visual Language
+- Background: #0D1A2B ? #0F1D33 gradient.
+- Typography: Inter font; headers 20px, subheaders 12px, values 18–28px.
+- Colors: Text #E8F3FF, SubText #94A9C6, Stroke #2A3F55.
+- Gradients: Teal, Blue, Purple, Orange, Aqua, Lime families.
+ Navigation & Structure
+- Sidebar: 50px width, gradient, icon buttons, active indicator.
+- StackLayout: Flickable pages, vertical scroll only.
+ Cards
+- Rounded rectangle, gradient background, optional stroke.
+- Semantic colors: Battery ? Teal, Info ? Blue, Performance ? Purple, Alerts ? Orange.
+Buttons & Tags
+- Buttons: Primary #0AA1FF, white text, hover/pressed states.
+- Tags: Pill shape, color-coded by status (success/info/warning/error).
+Charts
+- Stroke widths: 2px lines, 14px donut rings.
+- Color coding: Power/Torque ? Pink/Blue.
+Climate Controls
+- Sliders: Subtle rails, bright fills.
+- Switches: Right-aligned, clear labels.
+Vehicle Health
+- Health summary card prominent.
+- System bars with teal fill.
+Charging Stations & Schedule
+- Station rows: Title, tag, details, navigate button.
+- Hourly rate bars: Color-coded by price tiers.
+Responsiveness
+- Breakpoints: 4 cards (?1280px), 3 cards (992–1279px), 2 cards (768–991px), 1 card (<768px).
+ Button Colors
+- Primary: Blue, Secondary: Muted rails, Danger: Orange/Red, Success: Teal/Lime.
+Cards & Colors
+- Battery ? Teal, Performance ? Purple, Charging ? Blue, Alerts ? Orange.
+Navigation Details
+- Sidebar icons ? StackLayout.currentIndex.
+Screens & Functional Modules
+Dashboard
+* Displays Battery Level, Range, Charging Status, Efficiency, Battery Temperature.
+* Quick Actions: Lock, Climate, Locate, Charge.
+* Real-time data binding for battery and range.
+* Color-coded status indicators.
+* Touch-enabled quick action buttons.
+Energy Consumption
+* Weekly and daily energy usage charts.
+* KPIs: Total kWh, Avg Daily, Efficiency, Regen.
+* Use ChartView or custom QML graphs for bar and line charts.
+* Smooth animations for data transitions.
+Battery Analytics
+* Battery health, charge cycles, average charge time.
+* Graphs for health over time and last charging session.
+* Gradient-based health visualization.
+* Interactive timeline charts.
+Performance Metrics
+* Acceleration profile, power & torque curves, performance rating.
+* Multi-series line charts with legends.
+* Real-time update for current performance metrics.
+Vehicle Health
+* System diagnostics (Battery, Motor, Brakes, Tires).
+* Maintenance alerts with severity levels.
+* Expandable list views for system status.
+* Color-coded severity tags.
+* Alert notifications integrated with backend.
+Charging Stations
+* Interactive map view with station details.
+* Availability, distance, price, power rating.
+* Integration with map component (QtLocation).
+* Dynamic status indicators.
+* Navigation button triggering route calculation.
+Climate Control
+* Cabin temperature, humidity, air quality.
+* Quick controls for Auto Mode, Seat Heating, Defrost.
+* Slider controls for temperature and fan speed.
+* Toggle switches for quick actions.
+* Multi-zone temperature display.
+Charging Schedule
+* Smart charging tips, hourly electricity rates.
+* User-defined schedules.
+* Editable schedule list with toggle switches.
+* Dynamic cost and savings calculation.
+Trip History
+* Past journeys with distance, energy used, cost.
+* Monthly summary.
+* Scrollable list with expandable details.
+* Trend indicators for efficiency comparison.
